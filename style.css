@@ -1,0 +1,248 @@
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Robo', sans-serif;
+     background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho (pode adicionar um título depois) */
+header {
+    background-color: #640101;;
+    padding: 1.5rem 2rem;
+    color: white;
+  justify-content: space-between;
+  gap: 50px;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw ;
+}
+.nav-links i:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+  
+}
+.nav-links li a {
+  color: white;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin: 0;
+  font-family: 
+  sans-serif;
+}
+.galeria {
+  display: flex;
+  justify-content: center; /* ou space-between / space-around */
+  flex-wrap: wrap; /* permite quebrar em telas pequenas */
+  gap: 20px; /* espaçamento entre as imagens */
+  padding: 20px;
+}
+
+.foto {
+  width: 350px; /* ou outro valor desejado */
+  text-align: center;
+}
+
+.foto img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+
+/* Seção principal */
+main {
+    width: 100%;
+    padding: 40px 60px;
+    background-color: #ffffff;
+}
+
+/* Título principal */
+.sobre h1 {
+    font-size: 2.8rem;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+/* Artigo */
+.sobre article {
+    padding: 10px 0;
+}
+
+/* Parágrafos */
+.sobre p {
+    margin-bottom: 20px;
+    font-size: 1.15rem;
+    text-align: justify;
+}
+
+/* Subtítulos */
+.sobre h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: #000000;
+    border-left: 6px solid #640101;
+    padding-left: 12px;
+}
+
+/* Negrito */
+strong {
+    color: #000000;
+}
+
+/* Rodapé */
+footer {
+    background-color: #640101;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+#topo {
+  position: fixed;
+  bottom: 60px;
+  right: 20px;
+  display: none;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.carrossel-container {
+  position: relative;
+  width: 550px;  /* ajuste conforme preferir */
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.carrossel {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carrossel img {
+  width: 641px;  /* mesmo que o container */
+  height: 400px; /* ajuste para manter proporção */
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.carrossel-container button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.3);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  user-select: none;
+}
+
+#prev {
+  left: 10px;
+}
+
+#next {
+  right: 10px;
+}
+
+form {
+  max-width: 500px;
+  margin: 40px 0px 40px 60px;
+  padding: 20px;
+  background-color: #f3f3f3;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+form input[type="text"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 2px solid #5a1111;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form textarea:focus {
+  border-color: #5a1111;
+  outline: none;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+form input[type="submit"] {
+  background-color: #5a1111;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #5a4a85;
+}
+
+
+@media (max-width: 600px) {
+  .carrossel img {
+    max-height: 250px;
+    border-radius: 10px;
+  }
+
+  .carrossel-botoes {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .carrossel-botoes button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
